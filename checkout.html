@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thanh toán</title>
+
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+
+<div class="checkout-container">
+  <h2>🧾 Thanh toán đơn hàng</h2>
+
+  <!-- THÔNG TIN KHÁCH HÀNG -->
+  <div class="section">
+    <h3>Thông tin giao hàng</h3>
+    <input type="text" placeholder="Họ và tên" required>
+    <input type="text" placeholder="Số điện thoại" required>
+    <input type="text" placeholder="Địa chỉ giao hàng" required>
+  </div>
+
+  <!-- PHƯƠNG THỨC THANH TOÁN -->
+  <div class="section">
+    <h3>Phương thức thanh toán</h3>
+
+    <label class="radio">
+      <input type="radio" name="payment" value="cod" checked>
+      Thanh toán khi nhận hàng (COD)
+    </label>
+
+    <label class="radio">
+      <input type="radio" name="payment" value="qr">
+      Chuyển khoản QR
+    </label>
+
+    <!-- QR CODE -->
+    <div id="qr-box">
+      <p>Quét mã QR để thanh toán</p>
+      <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=Thanh%20toan%20don%20hang" alt="QR">
+    </div>
+  </div>
+
+  <!-- PHÍ & TỔNG TIỀN -->
+  <div class="section summary">
+    <p>Tạm tính: <span id="subtotal">0</span> đ</p>
+    <p>Phí vận chuyển: <span id="shipping">30000</span> đ</p>
+    <h3>Tổng cộng: <span id="total">0</span> đ</h3>
+  </div>
+
+  <!-- HÀNH ĐỘNG -->
+  <button id="place-order">✅ Đặt hàng</button>
+  <a href="cart.html" class="back">← Quay lại giỏ hàng</a>
+</div>
+
+<script src="js/checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,2579 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sport Shop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style4.css">
+</head>
+
+<body id="top">
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#top">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMdT7XXUCGTWvWbsFE1iS6fN-CXOAih-WuTw&s"
+        alt="Logo" width="50">
+      Sport Shop
+    </a>
+
+<form class="d-flex ms-3 me-auto" role="search" id="searchForm">
+  <input class="form-control me-2" type="search" id="searchInput" placeholder="Tìm kiếm sản phẩm..."
+    aria-label="Search">
+  <button class="btn btn-warning" type="submit">Tìm</button>
+</form>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+  <span class="navbar-toggler-icon"></span>
+</button>
+
+<script src="search.js"></script>
+
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#product">Sản phẩm</a></li>
+        <li class="nav-item"><a class="nav-link" href="#footer">Liên hệ</a></li>
+        <li class="nav-item"><a class="nav-link" href="dang ki.html">Đăng Kí</a></li>
+
+        <li>
+          <a href="profile.html" class="btn btn-outline-light ms-2">
+            👤
+          </a>
+        </li>
+
+        <li>
+          <a href="cart.html" class="btn btn-outline-light ms-2">
+            🛒 Giỏ hàng <span class="badge bg-warning text-dark"></span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+        </div>
+        <div class="modal-body">
+          <table class="table align-middle">
+            <thead>
+              <tr>
+                <th>Sản phẩm</th>
+                <th>Giá</th>
+                <th>Số lượng</th>
+                <th>Tổng</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <img src="images/nike.jpg" alt="Nike" width="60" class="me-2">
+                  Giày chạy bộ Nike ZoomX
+                </td>
+                <td>2.490.000đ</td>
+                <td>1</td>
+                <td>2.490.000đ</td>
+              </tr>
+              <tr>
+                <td>
+                  <img src="images/adidas.jpg" alt="Adidas" width="60" class="me-2">
+                  Áo thể thao Adidas
+                </td>
+                <td>790.000đ</td>
+                <td>1</td>
+                <td>790.000đ</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="text-end fw-bold">Tổng cộng: 3.280.000đ</div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua sắm</button>
+          <a href="#" class="btn btn-success">Thanh toán</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<header class="hero text-center text-white d-flex align-items-center justify-content-center">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h1>🏆 Chào mừng đến với <span class="highlight">Sport Shop</span></h1>
+    <p class="lead">Nơi hội tụ đam mê thể thao và phong cách sống năng động</p>
+    <a href="#product" class="btn btn-light btn-lg mt-3">Khám phá ngay</a>
+  </div>
+</header>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <div id="promoBanner" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <a href="#productModal1Labe30">
+          <img
+            src="https://supersports.com.vn/cdn/shop/files/ASICS_Tokyo_1545x500_73e25770-074a-494e-bd3c-499e7c53a7b0.jpg?v=1758160757&width=1920"
+            class="d-block w-100" alt="Khuyến mãi giày Asics">
+        </a>
+        <div class="carousel-caption d-none d-md-block">
+          <h5>🔥 Giày Asics giảm giá 30%</h5>
+          <p>Chỉ trong tuần này – Số lượng có hạn!</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <a href="#">
+          <img
+            src="https://supersports.com.vn/cdn/shop/files/Nike_Vomero_18_1545x500_276a9e13-f03a-4eea-88dd-27146e1cd143.jpg?v=1758003366&width=1920"
+            class="d-block w-100" alt="Áo thể thao Adidas">
+        </a>
+        <div class="carousel-caption d-none d-md-block">
+          <h5>🏃 Giày chạy bộ mới</h5>
+          <p>Thoáng khí, phong cách, giá tốt</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <a href="#">
+          <img
+            src="https://supersports.com.vn/cdn/shop/files/Adidas_LFC_3rd_Jersey_1545x500_89eab0d2-481d-4053-8707-d3c62e154e1d.jpg?v=1758009098&width=1920"
+            class="d-block w-100" alt="Phụ kiện thể thao">
+        </a>
+        <div class="carousel-caption d-none d-md-block">
+          <h5>👕 Áo thể thao</h5>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#promoBanner" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#promoBanner" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#promoBanner" data-bs-slide-to="0" class="active" aria-current="true"
+        aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#promoBanner" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#promoBanner" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+  </div>
+
+  <main>
+    <div class="container mt-5">
+      <h3 class="mb-4 text-primary text-center">Giày nam</h3>
+      <div class="row">
+        <div id="product">
+          <section class="container my-5">
+            <div class="row g-4">
+              <div class="col-md-4 mb-4">
+                <div class="card product-card">
+                  <img src="https://supersports.com.vn/cdn/shop/files/DJ6566-104-1.jpg?v=1728985616&width=1000"
+                    class="card-img-top" alt="Giày Nike">
+                  <div class="card-body">
+                    <h5 class="card-title">Giày Chạy Bộ Nam Nike Zoomx Streakfly - Trắng</h5>
+                    <p class="card-text">Thiết kế nhẹ, bền, phù hợp mọi địa hình.</p>
+                    <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                      data-bs-target="#productModal1">Mua
+                      ngay</a>
+                  </div>
+                </div>
+              </div>
+              <div class="modal fade" id="productModal1" tabindex="-1" aria-labelledby="productModal1Label"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h5 class="modal-title" id="productModal1Label">Giày chạy bộ Nike ZoomX</h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                    </div>
+                    <div class="modal-body">
+                      <img src="https://supersports.com.vn/cdn/shop/files/DJ6566-104-1.jpg?v=1728985616&width=1000"
+                        class="img-fluid mb-3" alt="Nike ZoomX">
+                      <p>Đế giữa ZoomX mang lại sự phản hồi tối ưu, nhẹ nhàng. Chiều cao lớp đệm thấp hơn so với
+                        Vaporfly, giúp giảm trọng lượng. Tất cả tạo nên đôi giày nhẹ đến mức bạn không cảm thấy chúng
+                        trên chân, giúp bạn đạt được tốc độ nhanh nhất qua các khúc cua và gia tốc trong bất kỳ cuộc đua
+                        nào.</p>
+                      <ul>
+                        <li>Size: 38–44</li>
+                        <li>Giá: 2.490.000đ</li>
+                        <li>Chất liệu: Vải Flyknit + đế ZoomX</li>
+                      </ul>
+                    </div>
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                      <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Giày chạy bộ Nike ZoomX',
+    2490000,
+    'https://supersports.com.vn/cdn/shop/files/DJ6566-104-1.jpg?v=1728985616&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                      <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog modal-lg modal-dialog-centered">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Đóng"></button>
+                            </div>
+                            <div class="modal-body">
+                              <table class="table align-middle">
+                                <thead>
+                                  <tr>
+                                    <th>Sản phẩm</th>
+                                    <th>Giá</th>
+                                    <th>Số lượng</th>
+                                    <th>Tổng</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  <tr>
+                                    <td>
+                                      <img
+                                        src="https://supersports.com.vn/cdn/shop/files/DJ6566-104-1.jpg?v=1728985616&width=1000"
+                                        alt="Nike" width="60" class="me-2">
+                                      Giày chạy bộ Nike ZoomX
+                                    </td>
+                                    <td>2.490.000đ</td>
+                                    <td>1</td>
+                                    <td>2.490.000đ</td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                              <div class="text-end fw-bold">Tổng cộng: 2.490.000đ</div>
+                            </div>
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                                sắm</button>
+                              <a href="#" class="btn btn-success">Thanh toán</a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4 mb-4">
+                <div class="card product-card">
+                  <img src="https://supersports.com.vn/cdn/shop/files/ID6173-1.jpg?v=1727859647&width=1000"
+                    class="card-img-top" alt="Áo Adidas">
+                  <div class="card-body">
+                    <h5 class="card-title">Giày Chạy Bộ Nam Adidas Adistar 3 Berlin - Xám</h5>
+                    <p class="card-text">Thiết kế nhẹ, bền, phù hợp mọi địa hình.</p>
+                    <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                      data-bs-target="#productModal2">Mua
+                      ngay</a>
+                  </div>
+                </div>
+              </div>
+              <div class="modal fade" id="productModal2" tabindex="-1" aria-labelledby="productModal1Label"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h5 class="modal-title" id="productModal1Label">Giày chạy bộ Adistar 3 Berlin - Xám</h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                    </div>
+                    <div class="modal-body">
+                      <img src="https://supersports.com.vn/cdn/shop/files/ID6173-1.jpg?v=1727859647&width=1000"
+                        class="img-fluid mb-3" alt="Nike ZoomX">
+                      <p>Giày Chạy Bộ Nam Adidas Adistar 3 Berlin giúp bạn duy trì nhịp độ ổn định cho những chặng đường
+                        chạy dài. Đế giữa REPETITOR hai lớp mang lại độ đệm tối đa và cảm giác năng động trong từng sải
+                        bước.</p>
+                      <ul>
+                        <li>Size: 38–44</li>
+                        <li>Giá: 2.515.000₫</li>
+                        <li>Chất liệu: Vải lưới, Tổng hợp</li>
+                      </ul>
+                    </div>
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                      <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Giày Chạy Bộ Nam Adidas Adistar 3 Berlin - Xám',
+    2300000,
+    'https://supersports.com.vn/cdn/shop/files/ID6173-1.jpg?v=1727859647&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                      <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog modal-lg modal-dialog-centered">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Đóng"></button>
+                            </div>
+                            <div class="modal-body">
+                              <table class="table align-middle">
+                                <thead>
+                                  <tr>
+                                    <th>Sản phẩm</th>
+                                    <th>Giá</th>
+                                    <th>Số lượng</th>
+                                    <th>Tổng</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  <tr>
+                                    <td>
+                                      <img
+                                        src="https://supersports.com.vn/cdn/shop/files/ID6173-1.jpg?v=1727859647&width=1000"
+                                        alt="Nike" width="60" class="me-2">
+                                      Giày Chạy Bộ Nam Adidas Adistar 3 Berlin - Xám
+                                    </td>
+                                    <td>2.515.000₫</td>
+                                    <td>1</td>
+                                    <td>2.515.000₫</td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                              <div class="text-end fw-bold">Tổng cộng: 2.515.000₫</div>
+                            </div>
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                                sắm</button>
+                              <a href="#" class="btn btn-success">Thanh toán</a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4 mb-4">
+                <div class="card product-card">
+                  <img src="https://supersports.com.vn/cdn/shop/files/IE3396-1.jpg?v=1727859647&width=1000"
+                    class="card-img-top" alt="Áo Adidas">
+                  <div class="card-body">
+                    <h5 class="card-title">Giày Chạy Bộ Nam Adidas Adizero Sl2 - Tím</h5>
+                    <p class="card-text">Chất liệu tái chế, Công nghệ đệm, Nhẹ</p>
+                    <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                      data-bs-target="#productModal21">Mua
+                      ngay</a>
+                  </div>
+                </div>
+              </div>
+              <div class="modal fade" id="productModal21" tabindex="-1" aria-labelledby="productModal1Label"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h5 class="modal-title" id="productModal1Label">Giày Chạy Bộ Nam Adidas Adizero Sl2 - Tím</h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                    </div>
+                    <div class="modal-body">
+                      <img src="https://supersports.com.vn/cdn/shop/files/IE3396-1.jpg?v=1727859647&width=1000"
+                        class="img-fluid mb-3" alt="Nike ZoomX">
+                      <p>Đôi giày chạy bộ adidas Adizero này được trang bị lớp đệm Lightstrike Pro đàn hồi, siêu nhẹ và
+                        hoàn
+                        trả năng lượng cho tốc độ ở tầm cao mới. Thân giày bằng vải lưới kỹ thuật cho cảm giác thoáng
+                        khí và
+                        nâng đỡ tập trung ở những vị trí cần thiết nhất giúp bạn lướt bay tới vạch đích.</p>
+                      <ul>
+                        <li>Size: 38–44</li>
+                        <li>Giá: 2.156.000₫</li>
+                        <li>Chất liệu: Vải lưới, Cao su</li>
+                      </ul>
+                    </div>
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                      <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Giày Chạy Bộ Nam Adidas Adizero Sl2 - Tím',
+    2156000,
+    'https://supersports.com.vn/cdn/shop/files/IE3396-1.jpg?v=1727859647&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                      <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog modal-lg modal-dialog-centered">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Đóng"></button>
+                            </div>
+                            <div class="modal-body">
+                              <table class="table align-middle">
+                                <thead>
+                                  <tr>
+                                    <th>Sản phẩm</th>
+                                    <th>Giá</th>
+                                    <th>Số lượng</th>
+                                    <th>Tổng</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  <tr>
+                                    <td>
+                                      <img
+                                        src="https://supersports.com.vn/cdn/shop/files/IE3396-1.jpg?v=1727859647&width=1000"
+                                        alt="Nike" width="60" class="me-2">
+                                      Giày Chạy Bộ Nam Adidas Adizero Sl2 - Tím
+                                    </td>
+                                    <td>2.156.000₫</td>
+                                    <td>1</td>
+                                    <td>2.156.000₫</td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                              <div class="text-end fw-bold">Tổng cộng: 2.156.000₫</div>
+                            </div>
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                                sắm</button>
+                              <a href="#" class="btn btn-success">Thanh toán</a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4 mb-4">
+                <div class="card product-card">
+                  <img src="https://supersports.com.vn/cdn/shop/files/IF6379-2.jpg?v=1722920144&width=1000"
+                    class="card-img-top" alt="Áo Adidas">
+                  <div class="card-body">
+                    <h5 class="card-title">Giày Đá Bóng Unisex Adidas Predator League Tf (Dành Cho Sân Cỏ Nhân Tạo) -
+                      Hồng</h5>
+                    <p class="card-text">Kiểm soát bóng, Chất liệu tái chế</p>
+                    <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                      data-bs-target="#productModal23">Mua
+                      ngay</a>
+                  </div>
+                </div>
+              </div>
+              <div class="modal fade" id="productModal23" tabindex="-1" aria-labelledby="productModal1Label"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h5 class="modal-title" id="productModal1Label">Giày Đá Bóng Unisex Adidas Predator League Tf
+                        (Dành Cho Sân Cỏ Nhân Tạo) - Hồng</h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                    </div>
+                    <div class="modal-body">
+                      <img src="https://supersports.com.vn/cdn/shop/files/IF6379-2.jpg?v=1722920144&width=1000"
+                        class="img-fluid mb-3" alt="Nike ZoomX">
+                      <p>Với kết cấu phủ vân sần 3D và các vây Strikescale tạo độ bám ở phần má trong bàn chân, thân
+                        giày
+                        Hybridfeel của đôi giày đá bóng League này có thiết kế tối ưu cho khả năng ghi bàn chuẩn xác.
+                        Bên
+                        dưới là đế đinh bằng cao su tạo độ ổn định trên sân cỏ nhân tạo.</p>
+                      <ul>
+                        <li>Size: 38–44</li>
+                        <li>Giá: 1.725.000₫</li>
+                        <li>Chất liệu: Cao su, Tổng hợp</li>
+                      </ul>
+                    </div>
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                      <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Giày Đá Bóng Unisex Adidas Predator League Tf - Hồng',
+    1725000,
+    'https://supersports.com.vn/cdn/shop/files/IF6379-2.jpg?v=1722920144&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                      <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog modal-lg modal-dialog-centered">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Đóng"></button>
+                            </div>
+                            <div class="modal-body">
+                              <table class="table align-middle">
+                                <thead>
+                                  <tr>
+                                    <th>Sản phẩm</th>
+                                    <th>Giá</th>
+                                    <th>Số lượng</th>
+                                    <th>Tổng</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  <tr>
+                                    <td>
+                                      <img
+                                        src="https://supersports.com.vn/cdn/shop/files/IF6379-2.jpg?v=1722920144&width=1000"
+                                        alt="Nike" width="60" class="me-2">
+                                      Giày Đá Bóng Unisex Adidas Predator League Tf (Dành Cho Sân Cỏ Nhân Tạo) - Hồng
+                                    </td>
+                                    <td>1.725.000₫</td>
+                                    <td>1</td>
+                                    <td>1.725.000₫</td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                              <div class="text-end fw-bold">Tổng cộng: 1.725.000₫</div>
+                            </div>
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                                sắm</button>
+                              <a href="#" class="btn btn-success">Thanh toán</a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4 mb-4">
+                <div class="card product-card">
+                  <img src="https://supersports.com.vn/cdn/shop/files/IF1482-1.jpg?v=1727859647&width=1000"
+                    class="card-img-top" alt="Áo Adidas">
+                  <div class="card-body">
+                    <h5 class="card-title">Giày Chạy Bộ Nam Adidas Ultraboost 5 - Xanh Dương</h5>
+                    <p class="card-text">Chất liệu tái chế, Công nghệ đệm, Hoàn trả năng lượng</p>
+                    <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                      data-bs-target="#productModal24">Mua
+                      ngay</a>
+                  </div>
+                </div>
+              </div>
+              <div class="modal fade" id="productModal24" tabindex="-1" aria-labelledby="productModal1Label"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h5 class="modal-title" id="productModal1Label">Giày Chạy Bộ Nam Adidas Ultraboost 5 - Xanh Dương
+                      </h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                    </div>
+                    <div class="modal-body">
+                      <img src="https://supersports.com.vn/cdn/shop/files/IF1482-1.jpg?v=1727859647&width=1000"
+                        class="img-fluid mb-3" alt="Nike ZoomX">
+                      <p>Thân giày PRIMEKNIT cho độ ôm tối ưu, cùng hệ thống Torsion System của chúng tôi mang đến khả
+                        năng
+                        định hướng đỉnh cao cho bước chạy của bạn. Và cuối cùng là độ bám đẳng cấp thế giới của đế ngoài
+                        Continental™ cho độ ma sát và chuyển động hoàn hảo.</p>
+                      <ul>
+                        <li>Size: 38–44</li>
+                        <li>Giá: 3.521.000₫</li>
+                        <li>Chất liệu: Vải lưới, Tổng hợp</li>
+                      </ul>
+                    </div>
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                      <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Giày Chạy Bộ Nam Adidas Ultraboost 5 - Xanh Dương',
+    3521000,
+    'https://supersports.com.vn/cdn/shop/files/IF1482-1.jpg?v=1727859647&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                      <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog modal-lg modal-dialog-centered">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Đóng"></button>
+                            </div>
+                            <div class="modal-body">
+                              <table class="table align-middle">
+                                <thead>
+                                  <tr>
+                                    <th>Sản phẩm</th>
+                                    <th>Giá</th>
+                                    <th>Số lượng</th>
+                                    <th>Tổng</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  <tr>
+                                    <td>
+                                      <img
+                                        src="https://supersports.com.vn/cdn/shop/files/IF1482-1.jpg?v=1727859647&width=1000"
+                                        alt="Nike" width="60" class="me-2">
+                                      Giày Chạy Bộ Nam Adidas Ultraboost 5 - Xanh Dương
+                                    </td>
+                                    <td>3.521.000₫</td>
+                                    <td>1</td>
+                                    <td>3.521.000₫</td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                              <div class="text-end fw-bold">Tổng cộng: 3.521.000₫</div>
+                            </div>
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                                sắm</button>
+                              <a href="#" class="btn btn-success">Thanh toán</a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4 mb-4">
+                <div class="card product-card">
+                  <img src="https://supersports.com.vn/cdn/shop/files/FQ8374-800-2.jpg?v=1737453543&width=1000"
+                    class="card-img-top" alt="Áo Adidas">
+                  <div class="card-body">
+                    <h5 class="card-title">Giày Đá Bóng Nam Nike Zoom Vapor 16 Academy Fg/Mg</h5>
+                    <p class="card-text">Kiểm soát bóng, Độ bám dính - Chống trơn trượt, Nhẹ</p>
+                    <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                      data-bs-target="#productModal27">Mua
+                      ngay</a>
+                  </div>
+                </div>
+              </div>
+              <div class="modal fade" id="productModal27" tabindex="-1" aria-labelledby="productModal1Label"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h5 class="modal-title" id="productModal1Label">Giày Đá Bóng Nam Nike Zoom Vapor 16 Academy Fg/Mg
+                      </h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                    </div>
+                    <div class="modal-body">
+                      <img src="https://supersports.com.vn/cdn/shop/files/FQ8374-800-2.jpg?v=1737453543&width=1000"
+                        class="img-fluid mb-3" alt="Nike ZoomX">
+                      <p>Giày Chạy Bộ Nam Adidas Adistar 3 Berlin giúp bạn duy trì nhịp độ ổn định cho những chặng đường
+                        chạy dài. Đế giữa REPETITOR hai lớp mang lại độ đệm tối đa và cảm giác năng động trong từng sải
+                        bước.</p>
+                      <ul>
+                        <li>Size: 38–44</li>
+                        <li>Giá: 1.828.000₫</li>
+                        <li>Chất liệu: Tổng hợp, TPU</li>
+                      </ul>
+                    </div>
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                      <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Giày Đá Bóng Nam Nike Zoom Vapor 16 Academy Fg/Mg',
+    1828000,
+    'https://supersports.com.vn/cdn/shop/files/FQ8374-800-2.jpg?v=1737453543&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                      <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog modal-lg modal-dialog-centered">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Đóng"></button>
+                            </div>
+                            <div class="modal-body">
+                              <table class="table align-middle">
+                                <thead>
+                                  <tr>
+                                    <th>Sản phẩm</th>
+                                    <th>Giá</th>
+                                    <th>Số lượng</th>
+                                    <th>Tổng</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  <tr>
+                                    <td>
+                                      <img
+                                        src="https://supersports.com.vn/cdn/shop/files/FQ8374-800-2.jpg?v=1737453543&width=1000"
+                                        alt="Nike" width="60" class="me-2">
+                                      Giày Đá Bóng Nam Nike Zoom Vapor 16 Academy Fg/Mg
+                                    </td>
+                                    <td>1.828.000₫</td>
+                                    <td>1</td>
+                                    <td>1.828.000₫</td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                              <div class="text-end fw-bold">Tổng cộng: 1.828.000₫</div>
+                            </div>
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                                sắm</button>
+                              <a href="#" class="btn btn-success">Thanh toán</a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-4 mb-4">
+                <div class="card product-card">
+                  <img src="https://supersports.com.vn/cdn/shop/files/3028169-101-1.jpg?v=1737080378&width=1000"
+                    class="card-img-top" alt="Áo Adidas">
+                  <div class="card-body">
+                    <h5 class="card-title">Giày Chạy Bộ Nam Under Armour Infinite Elite 2</h5>
+                    <p class="card-text">Công nghệ đệm, Hoàn trả năng lượng, Nhẹ</p>
+                    <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                      data-bs-target="#productModal29">Mua
+                      ngay</a>
+                  </div>
+                </div>
+              </div>
+              <div class="modal fade" id="productModal29" tabindex="-1" aria-labelledby="productModal1Label"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h5 class="modal-title" id="productModal1Label">Giày Chạy Bộ Nam Under Armour Infinite Elite 2
+                      </h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                    </div>
+                    <div class="modal-body">
+                      <img src="https://supersports.com.vn/cdn/shop/files/3028169-101-1.jpg?v=1737080378&width=1000"
+                        class="img-fluid mb-3" alt="Nike ZoomX">
+                      <p>Giày Chạy Bộ Nam Under Armour Infinite Elite 2 là lựa chọn hoàn hảo! Giày ược trang bị đệm UA
+                        HOVR+
+                        mới nhất, đàn hồi vượt trội - Giúp đôi chân bạn luôn cảm thấy thoải mái, duy trì sức mạnh không
+                        ngừng. Vì vậy, không gì có thể cản trở bạn!</p>
+                      <ul>
+                        <li>Size: 38–44</li>
+                        <li>Giá: 2.879.400₫</li>
+                        <li>Chất liệu: Lưới tổng hợp, Cao su</li>
+                      </ul>
+                    </div>
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                      <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Giày Chạy Bộ Nam Under Armour Infinite Elite 2',
+    2879000,
+    'https://supersports.com.vn/cdn/shop/files/3028169-101-1.jpg?v=1737080378&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                      <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog modal-lg modal-dialog-centered">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                aria-label="Đóng"></button>
+                            </div>
+                            <div class="modal-body">
+                              <table class="table align-middle">
+                                <thead>
+                                  <tr>
+                                    <th>Sản phẩm</th>
+                                    <th>Giá</th>
+                                    <th>Số lượng</th>
+                                    <th>Tổng</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  <tr>
+                                    <td>
+                                      <img
+                                        src="https://supersports.com.vn/cdn/shop/files/3028169-101-1.jpg?v=1737080378&width=1000"
+                                        alt="Nike" width="60" class="me-2">
+                                      Giày Chạy Bộ Nam Under Armour Infinite Elite 2
+                                    </td>
+                                    <td>2.879.400₫</td>
+                                    <td>1</td>
+                                    <td>2.879.400₫</td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                              <div class="text-end fw-bold">Tổng cộng: 2.879.400₫</div>
+                            </div>
+                            <div class="modal-footer">
+                              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                                sắm</button>
+                              <a href="#" class="btn btn-success">Thanh toán</a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+        </div>
+
+        <!-- Giày nữ -->
+        <h3 class="mb-4 text-danger text-center">Giày nữ</h3>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/files/IB5169-500-1.jpg?v=1751515851&width=1000"
+                class="card-img-top" alt="Áo Adidas">
+              <div class="card-body">
+                <h5 class="card-title">Giày Chạy Bộ Nữ Nike Vomero 18 Se - Nhiều Màu</h5>
+                <p class="card-text">Thiết kế nhẹ, bền, phù hợp đa dạng loại địa hình.</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal3">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal3" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Giày Chạy Bộ Nữ Nike Vomero 18 Se - Nhiều Màu</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/files/IB5169-500-1.jpg?v=1751515851&width=1000"
+                    class="img-fluid mb-3" alt="Nike ZoomX">
+                  <p>Giày chạy bộ Vomero 18 Se với thiết kế nhẹ, đế phản hồi cao, phù hợp cho vận động viên và người
+                    yêu
+                    thể thao. Màu sắc nổi bật, phong cách hiện đại.</p>
+                  <ul>
+                    <li>Size: 36-40</li>
+                    <li>Giá: 3.631.200₫</li>
+                    <li>Chất liệu: Vải lưới, Cao su</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Giày Chạy Bộ Nữ Nike Vomero 18 Se - Nhiều Màu',
+    3631200,
+    'https://supersports.com.vn/cdn/shop/files/IB5169-500-1.jpg?v=1751515851&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img src="images/nike.jpg" alt="Nike" width="60" class="me-2">
+                                  Giày Chạy Bộ Nữ Nike Vomero 18 Se - Nhiều Màu
+                                </td>
+                                <td>3.631.200₫</td>
+                                <td>1</td>
+                                <td>3.631.200₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 3.631.200₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/files/1012B912.500-1.jpg?v=1756435431&width=1000"
+                class="card-img-top" alt="Áo Adidas">
+              <div class="card-body">
+                <h5 class="card-title">Giày Chạy Bộ Nữ Asics Novablast 5 Tokyo - Tím</h5>
+                <p class="card-text">Công nghệ đệm, Thoáng khí, Hoàn trả năng lượng</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal10">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal10" tabindex="-1" aria-labelledby="productModal1Labe30"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Labe30">Giày Chạy Bộ Nữ Asics Novablast 5 Tokyo - Tím</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/files/1012B912.500-1.jpg?v=1756435431&width=1000"
+                    class="img-fluid mb-3" alt="Nike ZoomX">
+                  <p>Công nghệ đệm FF BLAST™ MAX mang lại cảm giác êm ái vượt trội, giảm chấn động khi tiếp đất và cho
+                    bước bật mũi chân mạnh mẽ hơn, hỗ trợ tối đa hiệu suất tập luyện. Thiết kế lưỡi gà với cánh ôm gọn
+                    giúp cố định và giảm xê dịch, kết hợp cùng lớp lưới thoáng khí co giãn tối ưu. Hãy cùng nâng tầm
+                    trải nghiệm chạy bộ với NOVABLAST® 5 TOKYO – nơi công nghệ và sự thoải mái hòa quyện hoàn hảo!</p>
+                  <ul>
+                    <li>Size: 36-40</li>
+                    <li>Giá: 3.599.000₫</li>
+                    <li>Chất liệu: Vải lưới</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Giày Chạy Bộ Nữ Asics Novablast 5 Tokyo - Tím',
+    3599000,
+    'https://supersports.com.vn/cdn/shop/files/1012B912.500-1.jpg?v=1756435431&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img
+                                    src="https://supersports.com.vn/cdn/shop/files/1012B912.500-1.jpg?v=1756435431&width=1000"
+                                    alt="Nike" width="60" class="me-2">
+                                  Giày Chạy Bộ Nữ Asics Novablast 5 Tokyo - Tím
+                                </td>
+                                <td>3.599.000₫</td>
+                                <td>1</td>
+                                <td>3.599.000₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 3.599.000₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/files/HM6804-106-1.jpg?v=1757328393&width=1000"
+                class="card-img-top" alt="Áo Adidas">
+              <div class="card-body">
+                <h5 class="card-title">Giày Chạy Bộ Nữ Nike Vomero 18 - Xanh Mint</h5>
+                <p class="card-text">Công nghệ đệm, Êm ái, thoáng khí, đế bám, nhẹ</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal12">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal12" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Giày Chạy Bộ Nữ Nike Vomero 18 - Xanh Mint</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/files/HM6804-106-1.jpg?v=1757328393&width=1000"
+                    class="img-fluid mb-3" alt="Nike ZoomX">
+                  <p>Giày Chạy Bộ Nữ Nike Vomero 18 mang đến trải nghiệm chạy bộ êm ái tối đa nhờ lớp đệm siêu dày cùng
+                    thiết kế hiện đại. Đế giữa kết hợp ZoomX siêu nhẹ và ReactX siêu đàn hồi, giúp giảm áp lực và tạo
+                    cảm giác thoải mái suốt cả ngày. Mặt đế mới cùng các rãnh linh hoạt giúp chuyển đổi động tác từ gót
+                    - mũi chân mượt mà và tự nhiên hơn</p>
+                  <ul>
+                    <li>Size: 36-40</li>
+                    <li>Giá: 4.259.000₫</li>
+                    <li>Chất liệu: Vải lưới</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Giày Chạy Bộ Nữ Nike Vomero 18 - Xanh Mint',
+    4259000,
+    'https://supersports.com.vn/cdn/shop/files/HM6804-106-1.jpg?v=1757328393&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img
+                                    src="https://supersports.com.vn/cdn/shop/files/HM6804-106-1.jpg?v=1757328393&width=1000"
+                                    alt="Nike" width="60" class="me-2">
+                                  Giày Chạy Bộ Nữ Nike Vomero 18 - Xanh Mint
+                                </td>
+                                <td>4.259.000₫</td>
+                                <td>1</td>
+                                <td>4.259.000₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 4.259.000₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/files/IE8179-1.jpg?v=1720490179&width=1000"
+                class="card-img-top" alt="Áo Adidas">
+              <div class="card-body">
+                <h5 class="card-title">Giày Chạy Bộ Nữ Adidas Supernova Stride - Hồng</h5>
+                <p class="card-text">Thoải mái, Công nghệ đệm, Chống trơn trượt</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal22">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal22" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Giày Chạy Bộ Nữ Adidas Supernova Stride - Hồng</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/files/IE8179-1.jpg?v=1720490179&width=1000"
+                    class="img-fluid mb-3" alt="Nike ZoomX">
+                  <p>Với Supernova Stride, bạn sẵn sàng vượt qua mọi thử thách với sự tự tin, nhờ đế ngoài Adiwear làm
+                    từ cao su bền bỉ, mang đến độ bám tuyệt vời trên mọi bề mặt.</p>
+                  <ul>
+                    <li>Size: 36-40</li>
+                    <li>Giá: 2.300.000₫</li>
+                    <li>Chất liệu: Vải lưới, Tổng hợp</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Giày Chạy Bộ Nữ Adidas Supernova Stride - Hồng',
+    2300000,
+    'https://supersports.com.vn/cdn/shop/files/IE8179-1.jpg?v=1720490179&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img
+                                    src="https://supersports.com.vn/cdn/shop/files/IE8179-1.jpg?v=1720490179&width=1000"
+                                    alt="Nike" width="60" class="me-2">
+                                  Giày Chạy Bộ Nữ Adidas Supernova Stride - Hồng
+                                </td>
+                                <td>2.300.000₫</td>
+                                <td>1</td>
+                                <td>2.300.000₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 2.300.000₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/files/FJ9510-800-1.jpg?v=1731317223&width=1000"
+                class="card-img-top" alt="Áo Adidas">
+              <div class="card-body">
+                <h5 class="card-title">Giày Chạy Bộ Nữ Nike Air Winflo 11 - Hồng</h5>
+                <p class="card-text">Công nghệ đệm mới, Thoáng khí</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal25">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal25" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Giày Chạy Bộ Nữ Nike Air Winflo 11 - Hồng</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/files/FJ9510-800-1.jpg?v=1731317223&width=1000"
+                    class="img-fluid mb-3" alt="Nike ZoomX">
+                  <p>Lớp đệm đàn hồi mang đến cảm giác lái cân bằng cho các hoạt động chạy bộ hàng ngày. Trải nghiệm khả
+                    năng hoàn trả năng lượng với sự kết hợp giữa bọt Cushlon 3.0 và bộ Nike Air có chiều dài đầy đủ ở đế
+                    giữa.</p>
+                  <ul>
+                    <li>Size: 38–44</li>
+                    <li>Giá: 2.171.000₫</li>
+                    <li>Chất liệu: Cao su, Lưới tổng hợp</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Giày Chạy Bộ Nữ Nike Air Winflo 11 - Hồng',
+    2171000,
+    'https://supersports.com.vn/cdn/shop/files/FJ9510-800-1.jpg?v=1731317223&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img
+                                    src="https://supersports.com.vn/cdn/shop/files/FJ9510-800-1.jpg?v=1731317223&width=1000"
+                                    alt="Nike" width="60" class="me-2">
+                                  Giày Chạy Bộ Nữ Nike Air Winflo 11 - Hồng
+                                </td>
+                                <td>2.171.000₫</td>
+                                <td>1</td>
+                                <td>2.171.000₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 2.171.000₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="text-success text-center">Vợt Pickleball</h3>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/files/KZ1503-GRNV2-1.jpg?v=1754303552&width=1000"
+                class="card-img-top" alt="Áo Adidas">
+              <div class="card-body">
+                <h5 class="card-title">Vợt Pickleball Onix Z3 (V2) - Xanh</h5>
+                <p class="card-text">Kiểm soát bóng</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal14">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal14" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Vợt Pickleball Onix Z3 (V2) - Xanh</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/files/KZ1503-GRNV2-1.jpg?v=1754303552&width=1000"
+                    class="img-fluid mb-3" alt="Nike ZoomX">
+                  <p>Vợt có thiết kế mặt rộng (widebody) với lõi dày 14mm, giúp tạo cảm giác chắc chắn và ổn định khi
+                    đánh bóng. Mỗi cây vợt Z3 đều có viền bảo vệ cạnh (edge guard) và đạt chuẩn thi đấu của USA
+                    Pickleball, cho phép sử dụng trong các giải đấu chính thức.</p>
+                  <ul>
+                    <li>Giá: 1.999.000₫₫</li>
+                    <li>Chất liệu: Polypropylene, Composite</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Vợt Pickleball Onix Z3 (V2) - Xanh',
+    1999000,
+    'https://supersports.com.vn/cdn/shop/files/KZ1503-GRNV2-1.jpg?v=1754303552&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img
+                                    src="https://supersports.com.vn/cdn/shop/files/KZ1503-GRNV2-1.jpg?v=1754303552&width=1000"
+                                    alt="Nike" width="60" class="me-2">
+                                  Vợt Pickleball Onix Z3 (V2) - Xanh
+                                </td>
+                                <td>1.999.000₫</td>
+                                <td>1</td>
+                                <td>1.999.000₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 1.999.000₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/files/KZ1503-REDV2-1.jpg?v=1754303587&width=1000"
+                class="card-img-top" alt="Áo Adidas">
+              <div class="card-body">
+                <h5 class="card-title">Vợt Pickleball Onix Z3 (V2) - Đỏ</h5>
+                <p class="card-text"> Kiểm soát bóng</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal15">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal15" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Vợt Pickleball Onix Z3 (V2) - Đỏ</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/files/KZ1503-REDV2-1.jpg?v=1754303587&width=1000"
+                    class="img-fluid mb-3" alt="Nike ZoomX">
+                  <p>Vợt có thiết kế mặt rộng (widebody) với lõi dày 14mm, giúp tạo cảm giác chắc chắn và ổn định khi
+                    đánh bóng. Mỗi cây vợt Z3 đều có viền bảo vệ cạnh (edge guard) và đạt chuẩn thi đấu của USA
+                    Pickleball, cho phép sử dụng trong các giải đấu chính thức.</p>
+                  <ul>
+                    <li>Giá: 1.999.000₫</li>
+                    <li>Chất liệu: Polypropylene, Composite</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Vợt Pickleball Onix Z3 (V2) - Đỏ',
+    1999000,
+    'https://supersports.com.vn/cdn/shop/files/KZ1503-REDV2-1.jpg?v=1754303587&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img
+                                    src="https://supersports.com.vn/cdn/shop/files/KZ1503-REDV2-1.jpg?v=1754303587&width=1000"
+                                    alt="Nike" width="60" class="me-2">
+                                  Vợt Pickleball Onix Z3 (V2) - Đỏ
+                                </td>
+                                <td>1.999.000₫</td>
+                                <td>1</td>
+                                <td>1.999.000₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 1.999.000₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/files/KZ1503-BLKV2-1.jpg?v=1754303528&width=1000"
+                class="card-img-top" alt="Áo Adidas">
+              <div class="card-body">
+                <h5 class="card-title">Vợt Pickleball Onix Z3 (V2) - Đen</h5>
+                <p class="card-text">Kiểm soát bóng</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal16">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal16" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Vợt Pickleball Onix Z3 (V2) - Đen</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/files/KZ1503-BLKV2-1.jpg?v=1754303528&width=1000"
+                    class="img-fluid mb-3" alt="Nike ZoomX">
+                  <p>Vợt có thiết kế mặt rộng (widebody) với lõi dày 14mm, giúp tạo cảm giác chắc chắn và ổn định khi
+                    đánh bóng. Mỗi cây vợt Z3 đều có viền bảo vệ cạnh (edge guard) và đạt chuẩn thi đấu của USA
+                    Pickleball, cho phép sử dụng trong các giải đấu chính thức.</p>
+                  <ul>
+                    <li>Giá: 1.999.000₫</li>
+                    <li>Chất liệu: Polypropylene, Composite</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Vợt Pickleball Onix Z3 (V2) - Đen',
+    1999000,
+    'https://supersports.com.vn/cdn/shop/files/KZ1503-BLKV2-1.jpg?v=1754303528&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img
+                                    src="https://supersports.com.vn/cdn/shop/files/KZ1503-BLKV2-1.jpg?v=1754303528&width=1000"
+                                    alt="Nike" width="60" class="me-2">
+                                  Vợt Pickleball Onix Z3 (V2) - Đen
+                                </td>
+                                <td>1.999.000₫</td>
+                                <td>1</td>
+                                <td>1.999.000₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 1.999.000₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="text-success text-center">Phụ Kiện</h3>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/files/83-670z-1.jpg?v=1711363182&width=1000"
+                class="card-img-top" alt="Bóng rổ">
+              <div class="card-body">
+                <h5 class="card-title">Bóng rổ Spalding</h5>
+                <p class="card-text">Chuẩn thi đấu NBA, độ nảy chuẩn xác, độ bền cực cao.</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal4">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal4" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Bóng rổ Spalding</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/files/83-670z-1.jpg?v=1711363182&width=1000"
+                    class="img-fluid mb-3" alt="Bóng rổ">
+                  <p>Những cú úp rổ ngoạn mục, những đường chuyền tinh tế, tất cả đều nằm trong tầm kiểm soát với Banh
+                    Bóng Rổ Spalding VBA Logo Outdoor. Trái bóng được thiết kế dành riêng cho các sân chơi ngoài trời,
+                    là người bạn đồng hành đáng tin cậy cho các tín đồ bóng rổ đường phố. Spalding, thương hiệu hàng đầu
+                    thế giới về bóng rổ, đã tạo nên một sản phẩm chất lượng đỉnh cao với độ bền bỉ, lực bám hoàn hảo và
+                    cảm giác bóng tuyệt vời, giúp bạn chinh phục mọi thử thách trên sân.</p>
+                  <ul>
+                    <li>Size: 7</li>
+                    <li>Giá: 360.000₫</li>
+                    <li>Chất liệu: Da</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Bóng rổ Spalding',
+    360000,
+    'https://supersports.com.vn/cdn/shop/files/83-670z-1.jpg?v=1711363182&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img src="images/nike.jpg" alt="Nike" width="60" class="me-2">
+                                  Giày chạy bộ Nike ZoomX
+                                </td>
+                                <td>360.000₫</td>
+                                <td>1</td>
+                                <td>360.000₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 360.000₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/files/2780404000-1.jpg?v=1756284014&width=1000"
+                class="card-img-top" alt="Bình nước">
+              <div class="card-body">
+                <h5 class="card-title">Bình Nước Cầm Tay Camelbak Quick Grip Chill 500ML - Xanh Dương</h5>
+                <p class="card-text">Thiết kế nhỏ gọn, tiện lợi</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal5">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal5" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Bình Nước Cầm Tay Camelbak Quick Grip Chill 500ML -
+                    Xanh Dương</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/files/2780404000-1.jpg?v=1756284014&width=1000"
+                    class="img-fluid mb-3" alt="Bóng rổ">
+                  <p>Dễ dàng bổ sung nước và lưu trữ đồ thiết yếu chỉ trong tầm tay bạn. Bình Nước Cầm Tay Camelbak
+                    Quick Grip Chill 500Ml là lựa chọn lý tưởng cho những ai thường xuyên chạy bộ và cần cấp nước nhanh
+                    mà không muốn mang theo balo hay áo nước cồng kềnh. Thiết kế vừa vặn trong lòng bàn tay, đi kèm công
+                    nghệ Jet Valve™ giúp bạn dễ dàng uống nước với dòng chảy mạnh mẽ, giúp mỗi bước chạy đều luôn tràn
+                    đầy năng lượng.</p>
+                  <ul>
+                    <li>Size: 500ml</li>
+                    <li>Giá: 950.000₫</li>
+                    <li>Chất liệu: Nhựa, vải</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Bình Nước Cầm Tay Camelbak Quick Grip Chill 500ML - Xanh Dương',
+    950000,
+    'https://supersports.com.vn/cdn/shop/files/2780404000-1.jpg?v=1756284014&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img src="images/nike.jpg" alt="Nike" width="60" class="me-2">
+                                  Bình Nước Cầm Tay Camelbak Quick Grip Chill 500ML - Xanh Dương
+                                </td>
+                                <td>950.000₫</td>
+                                <td>1</td>
+                                <td>950.000₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 360.000₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/products/8-1177815523-1.jpg?v=1667818225&width=1600"
+                class="card-img-top" alt="Áo Adidas">
+              <div class="card-body">
+                <h5 class="card-title">Kính Bơi Người Lớn Speedo Fastskin Pure Focus - Đen</h5>
+                <p class="card-text">Chống sương mù, Giảm lực cản</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal8">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal8" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Kính Bơi Người Lớn Speedo Fastskin Pure Focus - Đen
+                  </h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/products/8-1177815523-1.jpg?v=1667818225&width=1600"
+                    class="img-fluid mb-3" alt="Nike ZoomX">
+                  <p>Fastskin Pure Focus Mirror là chiếc kính biểu tượng của Speedo dành cho vận động viên bơi lội
+                    chuyên nghiệp. Các tính năng vượt trội được kết hợp hài hòa trong thiết kế bắt mắt đảm bảo mang đến
+                    sức mạnh tổng hợp từ tốc độ, hiệu suất và phong cách. Sử dụng công nghệ tầm nhìn IQfit™ giúp hạn chế
+                    tình trạng rò rì nước khi đeo cũng như hạn chế tạo vết hằn trên mặt. Faskskin Elite giúp giảm 5% lực
+                    tác động, tăng cường sự thoải mái, độ bền và dễ sử dụng.</p>
+                  <ul>
+                    <li>Size: Free size</li>
+                    <li>Giá: 1.679.200₫</li>
+                    <li>Chất liệu: Polycarbonate, Silicon</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Kính Bơi Người Lớn Speedo Fastskin Pure Focus - Đen',
+    1679200,
+    'https://supersports.com.vn/cdn/shop/products/8-1177815523-1.jpg?v=1667818225&width=1600'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img
+                                    src="https://supersports.com.vn/cdn/shop/products/8-1177815523-1.jpg?v=1667818225&width=1600"
+                                    alt="Nike" width="60" class="me-2">
+                                  Kính Bơi Người Lớn Speedo Fastskin Pure Focus - Đen
+                                </td>
+                                <td>1.679.200₫</td>
+                                <td>1</td>
+                                <td>1.679.200₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 1.679.200₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/files/DJ9677-464-1.jpg?v=1737452603&width=1000"
+                class="card-img-top" alt="Áo Adidas">
+              <div class="card-body">
+                <h5 class="card-title">Ba Lô Thể Thao Co Dãn Nike Hike - Xanh Navy</h5>
+                <p class="card-text">Co giãn, Nhẹ</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal9">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal9" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Ba Lô Thể Thao Co Dãn Nike Hike - Xanh Navy</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/files/DJ9677-464-1.jpg?v=1737452603&width=1000"
+                    class="img-fluid mb-3" alt="Nike ZoomX">
+                  <p>Sẵn sàng tham gia các hoạt động ngoài trời với Ba Lô Thể Thao Nike Hike - một chiếc túi đa năng có
+                    thể dùng để đựng đồ học tập hay mang theo khi đi bộ đường dài trên các con đường mòn. Ngăn chính
+                    rộng rãi và ngăn kéo phía trước giúp bạn dễ dàng lấy đồ nhỏ. Quai đeo vai có đệm và nút điều chỉnh.
+                  </p>
+                  <ul>
+                    <li>Giá: 1.734.000₫</li>
+                    <li>Chất liệu: Polyester, Nylon</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Ba Lô Thể Thao Co Dãn Nike Hike - Xanh Navy',
+    1734000,
+    'https://supersports.com.vn/cdn/shop/files/DJ9677-464-1.jpg?v=1737452603&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img
+                                    src="https://supersports.com.vn/cdn/shop/files/DJ9677-464-1.jpg?v=1737452603&width=1000"
+                                    alt="Nike" width="60" class="me-2">
+                                  Ba Lô Thể Thao Nike Hike - Xanh Navy
+                                </td>
+                                <td>1.734.000₫</td>
+                                <td>1</td>
+                                <td>1.734.000₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 1.734.000₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/files/77919001-4.jpg?v=1757329111&width=1000"
+                class="card-img-top" alt="Áo Adidas">
+              <div class="card-body">
+                <h5 class="card-title">Áo Đá Bóng Nam Puma Portugal Sân Nhà Mùa Giải 2025 Replica - Đỏ</h5>
+                <p class="card-text">Nhẹ, Thoáng khí, Chất liệu tái chế</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal12">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal12" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Áo Đá Bóng Nam Puma Portugal Sân Nhà Mùa Giải 2025
+                    Replica - Đỏ</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/files/77919001-4.jpg?v=1757329111&width=1000"
+                    class="img-fluid mb-3" alt="Nike ZoomX">
+                  <p>Thiết kế dành cho người hâm mộ với phom dáng năng động, thoải mái, phù hợp mặc trong ngày thi đấu
+                    lẫn sinh hoạt thường ngày. Đặc biệt, áo sử dụng công nghệ RE:FIBRE - tái chế từ chất liệu vải đã qua
+                    sử dụng, góp phần bảo vệ môi trường. Hãy cùng Bồ Đào Nha viết tiếp lịch sử vinh quang!</p>
+                  <ul>
+                    <li>Size: XS-XXL</li>
+                    <li>Giá: 2.200.000₫</li>
+                    <li>Chất liệu: Vải lưới, Tổng hợp</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Áo Đá Bóng Nam Puma Portugal Sân Nhà Mùa Giải 2025 Replica - Đỏ',
+    2200000,
+    'https://supersports.com.vn/cdn/shop/files/77919001-4.jpg?v=1757329111&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img
+                                    src="https://supersports.com.vn/cdn/shop/files/ID6173-1.jpg?v=1727859647&width=1000"
+                                    alt="Nike" width="60" class="me-2">
+                                  Áo Đá Bóng Nam Puma Portugal Sân Nhà Mùa Giải 2025 Replica - Đỏ
+                                </td>
+                                <td>2.200.000₫</td>
+                                <td>1</td>
+                                <td>2.200.000₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 2.200.000₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/files/JV6428-6.jpg?v=1757385894&width=1000"
+                class="card-img-top" alt="Áo Adidas">
+              <div class="card-body">
+                <h5 class="card-title">Áo Đá Bóng Nam Adidas Liverpool Fc Sân Thứ Ba - Xanh Dương</h5>
+                <p class="card-text">Chất liệu tái chế</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal13">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal13" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Áo Đá Bóng Nam Adidas Liverpool Fc Sân Thứ Ba Mùa Giải
+                    25/26 - Xanh Dương</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/files/JV6428-6.jpg?v=1757385894&width=1000"
+                    class="img-fluid mb-3" alt="Nike ZoomX">
+                  <p>Áo Đá Bóng Nam Adidas Liverpool Fc Sân Thứ Ba Mùa Giải 25/26 là sự kết hợp hiện đại giữa phong cách
+                    cổ điển và tinh thần thể thao sôi động. Thiết kế sọc dọc tông xanh Equipment nổi bật, biểu tượng câu
+                    lạc bộ và logo Trefoil cổ điển xuất hiện đầy ấn tượng trên ngực áo. Công nghệ AEROREADY giúp kiểm
+                    soát mồ hôi, mang lại cảm giác khô ráo và thoải mái khi di chuyển – hoàn hảo cho fan Liverpool đam
+                    mê năng động trên mọi hành trình.</p>
+                  <ul>
+                    <li>Size: XS-XXL</li>
+                    <li>Giá: 2.200.000₫</li>
+                    <li>Chất liệu: Polyester</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Áo Đá Bóng Nam Adidas Liverpool Fc Sân Thứ Ba Mùa Giải 25/26 - Xanh Dương',
+    2200000,
+    'https://supersports.com.vn/cdn/shop/files/JV6428-6.jpg?v=1757385894&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img
+                                    src="https://supersports.com.vn/cdn/shop/files/JV6428-6.jpg?v=1757385894&width=1000"
+                                    alt="Nike" width="60" class="me-2">
+                                  Áo Đá Bóng Nam Adidas Liverpool Fc Sân Thứ Ba Mùa Giải 25/26 - Xanh Dương
+                                </td>
+                                <td>2.200.000₫</td>
+                                <td>1</td>
+                                <td>2.200.000₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 2.200.000₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/files/08434402-1.jpg?v=1754991892&width=1000"
+                class="card-img-top" alt="Áo Adidas">
+              <div class="card-body">
+                <h5 class="card-title">Banh Bóng Đá Puma Futsal 3 Ms</h5>
+                <p class="card-text">Thiết kế nhẹ, bền, phù hợp mọi địa hình, thời tiết, khí hậu.</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal17">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal17" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Banh Bóng Đá Puma Futsal 3 Ms - Nhiều Màu</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/files/08434402-1.jpg?v=1754991892&width=1000"
+                    class="img-fluid mb-3" alt="Nike ZoomX">
+                  <p>Banh Bóng Đá Puma Futsal 3 Ms là sự lựa chọn lý tưởng cho các trận đấu và buổi tập futsal trong
+                    nhà, giúp bạn kiểm soát bóng tối ưu, bền bỉ và mang lại hiệu suất vượt trội. Với thiết kế 32 miếng
+                    ghép truyền thống, chất liệu PU cao cấp và ruột bóng bằng butyl giữ khí tuyệt vời, quả bóng này đảm
+                    bảo độ nảy ổn định, cảm giác bóng chính xác trên mặt sân trong nhà</p>
+                  <ul>
+                    <li>Giá: 600.000₫</li>
+                    <li>Chất liệu: PU cao cấp</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Banh Bóng Đá Puma Futsal 3 Ms - Nhiều Màu',
+    600000,
+    'https://supersports.com.vn/cdn/shop/files/08434402-1.jpg?v=1754991892&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img
+                                    src="https://supersports.com.vn/cdn/shop/files/08434402-1.jpg?v=1754991892&width=1000"
+                                    alt="Nike" width="60" class="me-2">
+                                  Banh Bóng Đá Puma Futsal 3 Ms - Nhiều Màu
+                                </td>
+                                <td>600.000₫</td>
+                                <td>1</td>
+                                <td>600.000₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 600.000₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/files/1349705-002-1.jpg?v=1724662632&width=1000"
+                class="card-img-top" alt="Áo Adidas">
+              <div class="card-body">
+                <h5 class="card-title">Găng Tay Đánh Golf Under Armour Medal</h5>
+                <p class="card-text">Thoáng khí, Khô nhanh</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal19">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal19" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Găng Tay Đánh Golf Under Armour Medal</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/files/1349705-002-1.jpg?v=1724662632&width=1000"
+                    class="img-fluid mb-3" alt="Nike ZoomX">
+                  <p>Găng Tay Đánh Golf Under Armour Medal xứng đáng là chiếc găng tay luyện tập hàng ngày của bạn: Nhẹ,
+                    bền và có độ bám tốt.</p>
+                  <ul>
+                    <li>Size: S-XL</li>
+                    <li>Giá: 399.000₫</li>
+                    <li>Chất liệu: Tổng hợp</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Găng Tay Đánh Golf Under Armour Medal',
+    399000,
+    'https://supersports.com.vn/cdn/shop/files/1349705-002-1.jpg?v=1724662632&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img
+                                    src="https://supersports.com.vn/cdn/shop/files/1349705-002-1.jpg?v=1724662632&width=1000"
+                                    alt="Nike" width="60" class="me-2">
+                                  Găng Tay Đánh Golf Under Armour Medal
+                                </td>
+                                <td>399.000₫</td>
+                                <td>1</td>
+                                <td>399.000₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 399.000₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/files/1388083-001-1.jpg?v=1724662712&width=1000"
+                class="card-img-top" alt="Áo Adidas">
+              <div class="card-body">
+                <h5 class="card-title">Bao Tay Chạy Bộ Under Armour Competed</h5>
+                <p class="card-text">Thiết kế nhẹ, bền, phù hợp mọi địa hình.</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal20">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal20" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Bao Tay Chạy Bộ Under Armour Compete</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/files/1388083-001-1.jpg?v=1724662712&width=1000"
+                    class="img-fluid mb-3" alt="Nike ZoomX">
+                  <p>Bao Tay Chạy Bộ Under Armour Compete ôm sát cơ bắp của bạn để bạn cảm thấy mạnh mẽ hơn, đồng thời
+                    hút mồ hôi để bạn luôn mát mẻ và khô ráo.</p>
+                  <ul>
+                    <li>Giá: 333.000₫</li>
+                    <li>Chất liệu: Polyester, Elastane</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Bao Tay Chạy Bộ Under Armour Compete',
+    333000,
+    'https://supersports.com.vn/cdn/shop/files/1388083-001-1.jpg?v=1724662712&width=1000'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img
+                                    src="https://supersports.com.vn/cdn/shop/files/1388083-001-1.jpg?v=1724662712&width=1000"
+                                    alt="Nike" width="60" class="me-2">
+                                  Bao Tay Chạy Bộ Under Armour Compete
+                                </td>
+                                <td>333.000₫</td>
+                                <td>1</td>
+                                <td>333.000₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 333.000₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card">
+              <img src="https://supersports.com.vn/cdn/shop/products/IB7813-2.jpg?v=1723174328&width=1600"
+                class="card-img-top" alt="Áo Adidas">
+              <div class="card-body">
+                <h5 class="card-title">Vớ Adidas Milano 23 (1 Đôi) - Màu Trắng</h5>
+                <p class="card-text">Chất liệu tái chế, Hỗ trợ vòm chân, Thấm hút mồ hôi, Chống trơn trượt</p>
+                <a href="#" class="btn btn-primary btn-center" data-bs-toggle="modal"
+                  data-bs-target="#productModal28">Mua ngay</a>
+              </div>
+            </div>
+          </div>
+          <div class="modal fade" id="productModal28" tabindex="-1" aria-labelledby="productModal1Label"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="productModal1Label">Vớ Adidas Milano 23 (1 Đôi) - Màu Trắng</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://supersports.com.vn/cdn/shop/products/IB7813-2.jpg?v=1723174328&width=1600"
+                    class="img-fluid mb-3" alt="Nike ZoomX">
+                  <p>ôi tất đá bóng cao cổ hiệu năng cao này của adidas có các vùng nâng đỡ vòm bàn chân và vùng đệm tại
+                    những vị trí cần thiết. Công nghệ AEROREADY thấm hút ẩm giúp đôi chân bạn luôn khô ráo khi trau
+                    chuốt kỹ năng.</p>
+                  <ul>
+                    <li>Giá: 240.000₫</li>
+                    <li>Chất liệu: Polyester, Elastane</li>
+                  </ul>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                  <button
+  class="btn btn-success"
+  onclick="addToCartAndGo(
+    'Vớ Adidas Milano 23 (1 Đôi) - Màu Trắng',
+    240000,
+    'https://supersports.com.vn/cdn/shop/products/IB7813-2.jpg?v=1723174328&width=1600'
+  )"
+>
+  Thêm vào giỏ hàng
+</button>
+
+                  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h5 class="modal-title" id="cartModalLabel">🛒 Giỏ hàng của bạn</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                        </div>
+                        <div class="modal-body">
+                          <table class="table align-middle">
+                            <thead>
+                              <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              <tr>
+                                <td>
+                                  <img
+                                    src="https://supersports.com.vn/cdn/shop/products/IB7813-2.jpg?v=1723174328&width=1600"
+                                    alt="Nike" width="60" class="me-2">
+                                  Giày Chạy Bộ Nam Adidas Adistar 3 Berlin - Xám
+                                </td>
+                                <td>240.000₫</td>
+                                <td>1</td>
+                                <td>240.000₫</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <div class="text-end fw-bold">Tổng cộng: 240.000₫</div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tiếp tục mua
+                            sắm</button>
+                          <a href="#" class="btn btn-success">Thanh toán</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="bg-dark text-white text-center py-4">
+    <div class="container" id="footer">
+      <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-3 mb-4">
+              <h5 class="footer-title">🏢 CÔNG TY TNHH MTV THƯƠNG MẠI TỔNG HỢP (GTF)</h5>
+              <p>Văn phòng: S11.12 Phan Đăng Lưu, Phường Cát Linh, Hà Nội</p>
+              <p>Nhà máy: Lô D, Đường Phan Đăng Lưu, KP7, Long Bình Tân, Biên Hòa, Đồng Nai</p>
+              <p>Địa chỉ: 683 Đ. Lạc Long Quân, Phú Thượng, Tây Hồ, Hà Nội</p>
+            </div>
+
+            <div class="col-md-3 mb-4">
+              <h5 class="footer-title">📞 Hỗ trợ khách hàng</h5>
+              <ul class="list-unstyled">
+                <li><a href="#" class="footer-link">Giới thiệu</a></li>
+                <li><a href="#" class="footer-link">Hướng dẫn mua hàng</a></li>
+                <li><a href="#" class="footer-link">Thông tin liên hệ</a></li>
+                <li><a href="#" class="footer-link">Chính sách giao hàng</a></li>
+                <li><a href="#" class="footer-link">Chính sách đổi trả</a></li>
+                <li><a href="#" class="footer-link">Chính sách bảo mật</a></li>
+                <li><a href="#" class="footer-link">Cách thức đặt hàng</a></li>
+                <li><a href="#" class="footer-link">Mua trả góp</a></li>
+              </ul>
+            </div>
+
+            <div class="col-md-3 mb-4">
+              <h5 class="footer-title">🏬 Doanh nghiệp liên kết</h5>
+              <ul class="list-unstyled">
+                <li><a href="#" class="footer-link">Nguyễn Kim</a></li>
+                <li><a href="#" class="footer-link">Big C</a></li>
+              </ul>
+            </div>
+
+            <div class="col-md-3 mb-4">
+              <h5 class="footer-title">💳 Phương thức thanh toán</h5>
+              <div class="payment-icons">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeNy4CtwdQs6-sTC_4qAgABjC3OTNBPSmfPw&s"
+                  width="50" height="30" alt="Visa">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9VZnb9Orp1McpUUJLXlBbUEqDqYoGH_0Vgw&s"
+                  width="50" height="30" alt="MasterCard">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/JCB_logo.svg/2560px-JCB_logo.svg.png"
+                  width="50" height="30" alt="JCB">
+                <img src="https://www.shutterstock.com/image-vector/atm-symbol-button-sign-vector-600nw-2407755695.jpg"
+                  width="50" height="" alt="ATM">
+              </div>
+            </div>
+          </div>
+
+          <hr class="border-light">
+        </div>
+      </footer>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d238264.99330785745!2d105.8127966!3d21.0770344!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ab64f037388f%3A0xfed77785016bdccf!2sSupersports%20Lotte%20Mall%20T%C3%A2y%20H%E1%BB%93!5e0!3m2!1svi!2s!4v1758466832648!5m2!1svi!2s"
+        width="1250" height="500" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <p class="text-center mb-0">&copy; 2025 Sport Shop. All rights reserved.</p>
+    </div>
+  </footer>
+<script src="js/cart.js"></script>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app1.js"></script>
+
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Hồ sơ cá nhân</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Icon -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/profile.css">
+</head>
+
+<body>
+
+<div class="profile-wrapper">
+  <div class="profile-card">
+
+    <!-- Avatar -->
+    <div class="avatar-box">
+      <img src="https://caps.sa.ucsb.edu/sites/default/files/default_images/generic-user-icon.jpg" class="avatar">
+    </div>
+
+    <!-- Name -->
+    <h3 id="fullName"></h3>
+    <p class="username">@<span id="username"></span></p>
+
+    <!-- Info -->
+    <div class="profile-info">
+      <div class="info-item">
+        <i class="bi bi-envelope"></i>
+        <span id="email"></span>
+      </div>
+      <div class="info-item">
+        <i class="bi bi-telephone"></i>
+        <span id="phoneNumber"></span>
+      </div>
+      <div class="info-item">
+        <i class="bi bi-gender-ambiguous"></i>
+        <span id="gender"></span>
+      </div>
+    </div>
+
+    <!-- Actions -->
+    <div class="profile-actions">
+      <a href="Test.html" class="btn btn-outline-primary">⬅ Trang chủ</a>
+      <button id="logoutBtn" class="btn btn-warning">🚪 Đăng xuất</button>
+    </div>
+
+  </div>
+</div>
+
+<script src="js/profile.js"></script>
+</body>
+</html>

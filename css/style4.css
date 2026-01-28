@@ -1,0 +1,324 @@
+/* =====================
+   BIẾN MÀU & RESET
+===================== */
+:root {
+  --primary: #2196f3;
+  --secondary: #ffc107;
+  --dark: #333;
+  --radius: 10px;
+  --shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: #fff;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+.navbar-brand img {
+  border-radius: 6px;
+}
+
+.navbar .btn {
+  border-radius: 20px;
+}
+
+/* =====================
+   HERO
+===================== */
+.hero {
+  position: relative;
+  min-height: 30vh;
+  background: linear-gradient(135deg, #0d47a1, #1976d2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  padding: 40px 20px;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+}
+
+.hero p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+.hero .btn {
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+/* =====================
+   CAROUSEL
+===================== */
+.carousel-caption {
+  background: rgba(0,0,0,0.55);
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  opacity: 0.6;
+}
+
+.carousel-indicators .active {
+  opacity: 1;
+}
+
+/* =====================
+   PRODUCT LIST
+===================== */
+.product-list,
+.row.g-4 {
+  margin-top: 30px;
+}
+
+.product-card {
+  background: linear-gradient(180deg, #fff, #f9f9f9);
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.35s ease;
+}
+
+.product-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.4), transparent);
+  transform: translateX(-100%);
+}
+
+.product-card:hover::before {
+  transform: translateX(100%);
+  transition: 0.8s;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.25);
+}
+
+
+/* =====================
+   BUTTONS
+===================== */
+.btn-center {
+  margin-top: auto;
+  align-self: center;
+}
+
+.btn {
+  transition: all 0.25s ease;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* =====================
+   MODAL
+===================== */
+.modal-content {
+  border-radius: 12px;
+}
+
+.modal-body img {
+  border-radius: 8px;
+}
+
+/* =====================
+   TABLE (GIỎ HÀNG)
+===================== */
+.table img {
+  border-radius: 6px;
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+  background: var(--dark);
+  color: #fff;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 30px;
+}
+
+.footer-link {
+  color: #fff;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.footer-link:hover {
+  color: var(--secondary);
+  text-decoration: underline;
+}
+
+/* =====================
+   PAYMENT ICONS
+===================== */
+.payment-icons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.payment-icons img {
+  background: #fff;
+  padding: 5px;
+  border-radius: 4px;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+  }
+
+  .product-card img {
+    height: 160px;
+  }
+}
+
+@media (max-width: 576px) {
+  .product-card {
+    padding: 16px;
+  }
+}
+
+/* =====================
+   NAVBAR NÂNG CẤP
+===================== */
+.navbar {
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+#cart-count {
+  font-size: 0.7rem;
+  padding: 5px 7px;
+  animation: pop 0.3s ease;
+}
+
+@keyframes pop {
+  0% { transform: scale(0); }
+  100% { transform: scale(1); }
+}
+
+.product-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.12) rotate(1deg);
+}
+
+.modal-content {
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+  animation: zoomIn 0.35s ease;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.modal-footer .btn-success {
+  background: linear-gradient(135deg, #2e7d32, #66bb6a);
+  border: none;
+  font-weight: 600;
+}
+
+.modal-footer .btn-success:hover {
+  transform: scale(1.05);
+}
+
+/* =====================
+   APPLE STYLE SCROLL REVEAL
+===================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px) scale(0.96);
+  transition:
+    opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform, opacity;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Apple hover motion */
+.product-card {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.product-card:hover {
+  transform: translateY(-12px) scale(1.03);
+}
+
+.navbar {
+  animation: slideDown 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

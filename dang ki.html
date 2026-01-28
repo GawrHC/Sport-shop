@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Đăng ký tài khoản</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style6.css">
+</head>
+
+<body>
+  <a href="Test.html" class="home-fixed-btn" title="Về trang chính">
+    <i class="bi bi-house-fill"></i>
+  </a>
+
+  <div class="register-wrapper">
+    <div class="container register-card">
+
+      <h2 class="title text-center">Tạo tài khoản</h2>
+      <p class="subtitle text-center">Tham gia Sport Shop ngay hôm nay</p>
+
+      <form id="register-form">
+        <div class="row g-3">
+
+          <div class="col-md-6">
+            <label class="form-label">Họ và tên</label>
+            <input type="text" name="fullName" class="form-control" required>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Tên tài khoản</label>
+            <input type="text" name="username" class="form-control" required>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Email</label>
+            <input type="email" name="email" class="form-control" required>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Số điện thoại</label>
+            <input type="tel" name="phoneNumber" class="form-control" required>
+          </div>
+
+          <div class="col-md-6 password-box">
+            <label class="form-label">Mật khẩu</label>
+            <input type="password" name="password" id="regPassword" class="form-control" required>
+            <span class="toggle-password" data-target="regPassword">
+              <i class="bi bi-eye"></i>
+            </span>
+          </div>
+
+          <div class="col-md-6 password-box">
+            <label class="form-label">Nhập lại mật khẩu</label>
+            <input type="password" name="confirmPassword" id="regConfirmPassword" class="form-control" required>
+            <span class="toggle-password" data-target="regConfirmPassword">
+              <i class="bi bi-eye"></i>
+            </span>
+          </div>
+
+
+          <div class="col-12">
+            <label class="form-label">Giới tính</label>
+            <div class="d-flex gap-4">
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="gender" value="Nam" required>
+                <label class="form-check-label">Nam</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="gender" value="Nữ">
+                <label class="form-check-label">Nữ</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="gender" value="Khác">
+                <label class="form-check-label">Khác</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <button type="submit" class="btn btn-warning w-100 btn-register">
+              Đăng ký
+            </button>
+          </div>
+
+          <div class="col-12 text-center mt-2 d-flex flex-column gap-2">
+            <a href="dangnhap.html" class="login-link">
+              Đã có tài khoản? Đăng nhập
+            </a>
+          </div>
+
+
+        </div>
+      </form>
+
+    </div>
+  </div>
+
+  <script src="js/register.js"></script>
+  <script>
+    document.querySelectorAll(".toggle-password").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const input = document.getElementById(btn.dataset.target);
+        const isPassword = input.type === "password";
+
+        input.type = isPassword ? "text" : "password";
+        btn.innerHTML = isPassword
+          ? '<i class="bi bi-eye-slash"></i>'
+          : '<i class="bi bi-eye"></i>';
+      });
+    });
+  </script>
+
+</body>
+
+</html>
