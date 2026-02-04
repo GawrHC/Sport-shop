@@ -20,7 +20,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (email === user.email && password === user.password) {
       alert("Đăng nhập thành công! Xin chào " + user.fullName);
-      window.location.href = "Test.html";
+      window.location.href = "index.html";
     } else {
       alert("Email hoặc mật khẩu không đúng!");
     }

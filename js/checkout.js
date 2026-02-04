@@ -24,5 +24,5 @@ document.querySelectorAll('input[name="payment"]').forEach(radio => {
 document.getElementById("place-order").addEventListener("click", () => {
   alert("🎉 Đặt hàng thành công!");
   localStorage.removeItem("cart");
-  window.location.href = "Test.html";
+  window.location.href = "index.html";
 });
